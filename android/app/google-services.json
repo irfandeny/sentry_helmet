@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1046107221088",
+    "firebase_url": "https://pirdasdemo-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pirdasdemo",
+    "storage_bucket": "pirdasdemo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046107221088:android:23fb0131c988f5ad446705",
+        "android_client_info": {
+          "package_name": "com.example.sentryhelmet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTBcNvJ5EceVxbVgrpiMzzZULAARo-7Kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
